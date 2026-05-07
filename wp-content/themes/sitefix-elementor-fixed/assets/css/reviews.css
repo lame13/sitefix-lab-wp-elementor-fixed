@@ -1,0 +1,16 @@
+.nsd-review-page-note {
+	max-width: 760px;
+	color: var(--muted);
+}
+
+.nsd-review-grid {
+	margin-top: 22px;
+}
+
+.nsd-review-grid .nsd-review {
+	min-height: 210px;
+}
+
+.nsd-review-grid + .nsd-badge-grid {
+	margin-top: 28px;
+}

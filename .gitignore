@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.env
+wp-content/db.php
+wp-content/debug.log
+wp-content/cache/
+wp-content/upgrade/
+wp-content/uploads/
+wp-content/database/
+wp-content/plugins/sqlite-database-integration/
+*.sqlite
+*.sqlite-journal
+*.sql
